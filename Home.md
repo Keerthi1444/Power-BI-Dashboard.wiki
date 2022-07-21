@@ -1,0 +1,1 @@
+[Power BI Sales Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTI1NTg1MjktNzMzOS00MjUwLWI0MzAtMDU0MjU0OTIxZWM4IiwidCI6ImMyYzQzMTA2LTQ4ZjctNDQyYy04ZGQzLTkxZmJiODA0NjZiYyJ9)Welcome to the Power-BI-Dashboard wiki!
